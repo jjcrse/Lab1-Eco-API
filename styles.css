@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #eef2f3, #ffffff);
+    color: #222;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #1d3557;
+    margin-bottom: 35px;
+    font-weight: 700;
+  }
+  
+  .api-card {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 950px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .api-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  }
+  
+  .api-card h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    color: #457b9d;
+    margin-bottom: 15px;
+  }
+  
+  .api-card form,
+  .api-card .actions {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  input, select, button {
+    padding: 8px 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+  }
+  
+  button {
+    background: #1d3557;
+    color: white;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #457b9d;
+  }
+  
+  .results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-items: center;
+  }
+  
+  .card {
+    background: #fdfdfd;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    text-align: center;
+    max-width: 220px;
+  }
+  
+  .card img {
+    max-width: 140px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+  }
+  
+  .card h3 {
+    color: #1d3557;
+    margin-bottom: 5px;
+  }
+  
+  .loading { color: orange; font-weight: bold; text-align: center; }
+  .error { color: red; font-weight: bold; text-align: center; }
+  .empty { color: gray; font-style: italic; text-align: center; }
+  

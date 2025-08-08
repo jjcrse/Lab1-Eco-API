@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>APIs Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1> Hey Mister Edward</h1>
+
+
+  <section class="api-card">
+    <h2>Buscar Anime (Jikan API)</h2>
+    <form id="anime-form">
+      <input type="text" id="anime-search" placeholder="Nombre del anime">
+      <select id="anime-type">
+        <option value="">Cualquier tipo</option>
+        <option value="tv">TV</option>
+        <option value="movie">Movie</option>
+        <option value="ova">OVA</option>
+      </select>
+      <input type="number" id="anime-limit" placeholder="Límite" min="1" max="20">
+      <button type="submit">Buscar</button>
+    </form>
+    <div id="anime-status"></div>
+    <div id="anime-results" class="results"></div>
+  </section>
+
+
+  <section class="api-card">
+    <h2>Agentes de Valorant</h2>
+    <div class="actions">
+      <button id="load-agents">Cargar Agentes</button>
+    </div>
+    <div id="valorant-status"></div>
+    <div id="valorant-results" class="results"></div>
+  </section>
+
+
+  <section class="api-card">
+    <h2>Dato Curioso de Gatos</h2>
+    <div class="actions">
+      <button id="load-cat-fact">Mostrar dato</button>
+    </div>
+    <div id="cat-status"></div>
+    <div id="cat-result" class="results"></div>
+  </section>
+
+
+  <section class="api-card">
+    <h2>Buscar Pokémon</h2>
+    <form id="pokemon-form">
+      <input type="text" id="pokemon-name" placeholder="Nombre del Pokémon">
+      <button type="submit">Buscar</button>
+    </form>
+    <div id="pokemon-status"></div>
+    <div id="pokemon-result" class="results"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
